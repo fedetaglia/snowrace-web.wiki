@@ -3,7 +3,7 @@
 Api for snowrace application
 
 * [Create Race](#create-race)
-* [Races List](#races)
+* [Races List](#races-list)
 
 
 ##Create Race
@@ -40,7 +40,7 @@ http://....herokuapp.com/api/1/races
 }
 ```
 
-## Races Index
+## Races List
 
 Get races list for specific user
 
