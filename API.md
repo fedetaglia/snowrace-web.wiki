@@ -23,9 +23,11 @@ http://snowrace-web.herokuapp.com/api/1/races
 ```json
 
 {
-  "id": 14,
+  "race":{
+  
   "user_app_id": "123123",
-  "race_result": "kjdsnfksdf"
+  "race_result": "fadsfa dsafdsasf sd"
+  }
 }
 
 ```
