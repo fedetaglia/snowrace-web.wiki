@@ -54,12 +54,12 @@ http://....herokuapp.com/api/1/user/app_id/races
 
 ```
 [
-{
-"id": 9,
-"race_result": "dsadasdas da sjdiasd"
-},
-{
-"id": 10,
-"race_result": "dsadasdas da sjdiasd"
-}
+  {
+    "id": 9,
+    "race_result": "dsadasdas da sjdiasd"
+  },
+  {
+    "id": 10,
+    "race_result": "dsadasdas da sjdiasd"
+  }
 ]
