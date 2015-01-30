@@ -20,11 +20,10 @@ http://....herokuapp.com/api/1/races
 **Params**
 ```json
 
-{ 
-  "race" : { 
-    "user_app_id" : "bla10",
-    "race_result" : "dsadasdas da sjdiasd"
-  }
+{
+  "id": 14,
+  "user_app_id": "123123",
+  "race_result": "kjdsnfksdf"
 }
 
 ```
@@ -42,7 +41,7 @@ http://....herokuapp.com/api/1/races
 
 ## Races List
 
-Get races list for specific user
+Return a list of races for a specific user
 
 **URL**
 
@@ -50,3 +49,17 @@ Get races list for specific user
 ``` 
 http://....herokuapp.com/api/1/user/app_id/races
 ```
+
+**Response**
+
+```
+[
+{
+"id": 9,
+"race_result": "dsadasdas da sjdiasd"
+},
+{
+"id": 10,
+"race_result": "dsadasdas da sjdiasd"
+}
+]
