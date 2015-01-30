@@ -2,8 +2,8 @@
 
 Api for snowrace application
 
-* [Create Races](#create-race)
-* [Races](#orders)
+* [Create Race](#create-race)
+* [Races](#races)
 
 
 ##Create Race
@@ -27,4 +27,16 @@ http://....herokuapp.com/api/1/races
   }
 }
 
+```
+
+
+## Races
+
+Get races list for specific user
+
+**URL**
+
+*GET*
+``` 
+http://....herokuapp.com/api/1/user/app_id/races
 ```
