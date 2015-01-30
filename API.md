@@ -3,7 +3,7 @@
 Api for snowrace application
 
 * [Create Race](#create-race)
-* [Races](#races)
+* [Races List](#races)
 
 
 ##Create Race
