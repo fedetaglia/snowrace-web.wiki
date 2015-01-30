@@ -16,7 +16,7 @@ Posts races to server.
 
 *POST*
 ``` 
-http://....herokuapp.com/api/1/races
+http://snowrace-web.herokuapp.com/api/1/races
 ```
 
 **Params**
@@ -49,7 +49,7 @@ Return a list of races for a specific user
 
 *GET*
 ``` 
-http://....herokuapp.com/api/1/user/app_id/races
+http://snowrace-web.herokuapp.com/api/1/user/app_id/races
 ```
 
 **Response**
