@@ -2,6 +2,8 @@
 
 Api for snowrace application
 
+Every API request should have an auth_token params.
+
 * [Create Race](#create-race)
 * [Races List](#races-list)
 
