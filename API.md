@@ -40,7 +40,7 @@ http://....herokuapp.com/api/1/races
 }
 ```
 
-## Races
+## Races Index
 
 Get races list for specific user
 
