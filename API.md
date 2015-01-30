@@ -22,13 +22,21 @@ http://....herokuapp.com/api/1/races
 
 { 
   "race" : { 
-    "user_app_id" : "123123",
+    "user_app_id" : "bla10",
     "race_result" : "dsadasdas da sjdiasd"
   }
 }
 
 ```
 
+**Response**
+
+{
+  "response": {
+    "user_app_id": "bla10",
+    "race_result": "dsadasdas da sjdiasd"
+  }
+}
 
 ## Races
 
